@@ -1,6 +1,6 @@
 # hey, i'm otávio 👋
 
-**Cybersecurity student @ FIAP**  
+**Cybersecurity graduate @ FIAP**  
 **Computer Engineering student @ SENAC**
 
 <p align="left">
