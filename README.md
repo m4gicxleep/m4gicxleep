@@ -33,7 +33,7 @@ This is where I keep my projects, experiments, and whatever I find interesting a
   <img src="https://img.shields.io/badge/IoT_Security-0277BD?style=flat-square" />
   <img src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Networking-1565C0?style=flat-square" />
-  <img src="https://img.shields.io/badge/Low_Level-5D4037?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cryptography-5D4037?style=flat-square" />
   <img src="https://img.shields.io/badge/Reverse_Engineering-424242?style=flat-square" />
 </p>
 
